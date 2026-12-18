@@ -1,0 +1,145 @@
+.roadmap {
+  padding: 60px 0;
+  position: relative;
+  &__title {
+    font-size: 60px;
+    font-weight: 700;
+    line-height: 63px;
+    text-align: center;
+    margin-bottom: 70px;
+  }
+  &__list {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  &__item {
+    background: #ffffffb2;
+    border-radius: 24px;
+    padding: 50px 30px 30px;
+    border: 1px solid #f3e2df;
+    position: relative;
+    &Title {
+      margin-bottom: 12px;
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 19.8px;
+    }
+    &Description {
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 22.4px;
+    }
+    &Number {
+      position: absolute;
+      background: #b46d61;
+      width: 61px;
+      height: 56px;
+      border-radius: 26.5px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      left: 50%;
+      transform: translateX(-50%);
+      top: -28px;
+      font-family: var(--font-playfair-display);
+      font-size: 30.37px;
+      font-weight: 600;
+      line-height: 42.51px;
+      color: #ffffff;
+    }
+    &:nth-child(1) {
+      background: #faf2f1;
+    }
+  }
+  &__button {
+    margin-top: 84px;
+    &:hover {
+      & strong {
+        background: #3f9c93;
+      }
+      & div {
+        background: #3f9c93;
+        color: #ffffff;
+      }
+    }
+  }
+  &__image {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 3px;
+    width: 100%;
+    max-width: 1920px;
+    height: auto;
+  }
+}
+
+@media screen and (max-width: 1200px) {
+  .roadmap {
+    &__list {
+      flex-wrap: wrap;
+      gap: 30px 20px;
+    }
+    &__item {
+      width: calc(50% - 10px);
+    }
+  }
+}
+@media screen and (max-width: 768px) {
+  .roadmap {
+    padding: 35px 0;
+    &__list {
+      flex-direction: column;
+      gap: 6px;
+    }
+    &__item {
+      width: 100%;
+      padding: 20px 12px;
+      &Number {
+        position: static;
+        transform: translateX(0%);
+        width: 48px;
+        height: 44px;
+        margin-bottom: 24px;
+        border-radius: 20.82px;
+        font-size: 23.86px;
+        line-height: 33.4px;
+        padding-bottom: 6px;
+      }
+      &Title {
+        font-size: 17px;
+        line-height: 18.7px;
+      }
+      &Description {
+        font-size: 15px;
+        line-height: 21px;
+      }
+    }
+    &__button {
+      margin-top: 24px;
+    }
+    &__title {
+      font-size: 36px;
+      line-height: 36px;
+      margin-bottom: 30px;
+    }
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .roadmap__image {
+    display: none;
+  }
+  .roadmap__button {
+    width: 100%;
+    & strong {
+      width: 59px;
+      height: 59px;
+      min-width: 59px;
+    }
+    & div {
+      width: calc(100% - 44px);
+    }
+  }
+}

@@ -1,0 +1,227 @@
+.footer {
+  background: #0e0e0d;
+  padding: 50px 0 22px;
+  &__logo {
+    margin-bottom: 15px;
+  }
+  &__top {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #ffffff26;
+    &Logo {
+      & p {
+        font-size: 15px;
+        font-weight: 700;
+        line-height: 21px;
+        max-width: 156px;
+        color: #ffffffcc;
+      }
+      & img {
+        width: 66px;
+        height: auto;
+      }
+    }
+    &NavList {
+      display: flex;
+      gap: 20px 70px;
+      flex-wrap: wrap;
+      max-width: 350px;
+      & li {
+        min-width: 140px;
+      }
+      & li a {
+        font-size: 15px;
+        font-weight: 400;
+        line-height: 16.5px;
+        color: #ffffffcc;
+        padding-left: 20px;
+        position: relative;
+        transition: all 0.3s ease-in-out;
+        &:hover {
+          &::after {
+            content: '';
+            position: absolute;
+            right: 0;
+            bottom: -4px;
+            width: calc(100% - 20px);
+            height: 1px;
+            background-color: #fff;
+          }
+        }
+        &::before {
+          content: '';
+          position: absolute;
+          left: 0;
+          top: 50%;
+          transform: translateY(-50%);
+          width: 10px;
+          height: 10px;
+          border-radius: 2px;
+          background-color: #80cdc5;
+        }
+      }
+    }
+    &Contacts {
+      background: #ffffff1a;
+      border-radius: 20px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      &Link {
+        font-size: 15px;
+        font-weight: 700;
+        line-height: 18.3px;
+        color: #ffffffcc;
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        transition: all 0.3s ease-in-out;
+        &:hover {
+          color: #80cdc5;
+        }
+      }
+      &Text {
+        font-size: 15px;
+        font-weight: 700;
+        line-height: 18.3px;
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        color: #ffffffcc;
+      }
+    }
+  }
+  &__bottom {
+    padding: 10px 0 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    &Copy {
+      color: #ffffff66;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 19.6px;
+    }
+    &ListDocs {
+      display: flex;
+      gap: 36px;
+      align-items: center;
+      & li a {
+        font-size: 13px;
+        font-weight: 400;
+        line-height: 18.72px;
+        color: #ffffff80;
+        padding-bottom: 2px;
+        transition: all 0.3s ease-in-out;
+        &:hover {
+          color: #ffffffcc;
+          text-decoration: underline;
+        }
+      }
+    }
+    &ListSocials {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      & li a {
+        font-size: 17px;
+        font-weight: 700;
+        line-height: 24.48px;
+        color: #81ccc5;
+        padding-bottom: 1px;
+        transition: all 0.3s ease-in-out;
+        &:hover {
+          text-decoration: underline;
+        }
+      }
+    }
+  }
+  &__develop {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    justify-content: center;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 18.72px;
+    color: #FFF;
+    opacity: 0.5;
+    & img {
+      width: 77px;
+      height: auto;
+    }
+  }
+}
+
+
+
+@media screen and (max-width: 1024px) {
+  .footer {
+    &__top {
+      flex-wrap: wrap;
+      gap: 30px;
+      border-bottom: none;
+      &Logo {
+        width: 100%;
+      }
+      &NavList {
+        gap: 20px 40px;
+        max-width: 323px;
+      }
+    }
+    &__bottom {
+      flex-direction: column-reverse;
+      gap: 20px;
+      padding-bottom: 20px;
+      &ListSocials {
+        border-bottom: 1px solid #ffffff26;
+        width: 100%;
+        padding: 0 0 30px;
+        align-items: center;
+        justify-content: center;
+      }
+      &ListDocs {
+        flex-wrap: wrap;
+        gap: 10px 50px;
+        max-width: 276px;
+        & li {
+          width: calc(50% - 25px);
+        }
+      }
+    }
+  }
+}
+@media screen and (max-width: 768px) {
+  .footer {
+    &__top {
+      flex-direction: column;
+      gap: 30px;
+      &NavList {
+        margin: 0 auto;
+      }
+      &Logo {
+        width: max-content;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 10px;
+        & a {
+          text-align: center;
+        }
+        & p {
+          text-align: center;
+        }
+      }
+      &Contacts {
+        max-width: 359px;
+        margin: 0 auto;
+        padding: 20px;
+      }
+    }
+    &__bottom {}
+  }
+}

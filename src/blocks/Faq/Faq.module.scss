@@ -1,0 +1,53 @@
+.faq {
+    padding: 60px 0;
+    &__title {
+        text-align: center;
+        font-size: 60px;
+        font-weight: 700;
+        line-height: 105%;
+        margin-bottom: 44px;
+    }
+    &__box {
+        width: 100%;
+        max-width: 800px;
+        margin: 0 auto;
+    }
+    &__button {
+        color: #0E0E0D;
+        font-size: 17px;
+        font-weight: 700;
+        line-height: 140%; 
+        display: flex;
+        padding: 20px 40px;
+        justify-content: center;
+        align-items: center;
+        border-radius: 100px;
+        border: 1px solid #81CCC5;
+        outline: none;
+        background-color: transparent;
+        transition: all 0.3s ease-in-out;
+        margin: 40px auto 0;
+        &:hover {
+            background-color: #E6F5F3;
+        }
+    }
+    &__seo {
+        opacity: 0;
+        visibility: hidden;
+        height: 0.1px;
+    }
+}
+
+@media  screen and (max-width: 768px) {
+    .faq {
+        padding: 35px 0;
+        &__title {
+            font-size: 36px;
+            line-height: 36px;
+            margin-bottom: 30px;
+        }
+        &__button {
+            margin-top: 30px;
+        }
+    }
+}

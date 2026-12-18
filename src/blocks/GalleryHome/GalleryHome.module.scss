@@ -1,0 +1,86 @@
+.galleryHome {
+  padding: 14px 0;
+  & h2 {
+    font-weight: 400;
+    font-size: 60px;
+    line-height: 105%;
+    text-align: center;
+    margin-bottom: 44px;
+    b {
+      font-weight: 700;
+    }
+  }
+  &__box {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    &Item {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: calc(33.33% - 13.33px);
+      border-radius: 20px;
+      overflow: hidden;
+      aspect-ratio: 1;
+
+      & img {
+        object-fit: contain;
+        border-radius: 20px;
+        overflow: hidden;
+      }
+    }
+  }
+  &__button {
+    margin: 40px auto 0;
+    text-align: center;
+    border: 1px solid #81ccc5;
+    background: transparent;
+    border-radius: 100px;
+    padding: 20px 40px;
+    font-weight: 700;
+    font-size: 17px;
+    line-height: 140%;
+    color: #0e0e0d;
+    transition: all 0.3s ease-in-out;
+    position: relative;
+    z-index: 2;
+    display: block;
+    width: max-content;
+    &:hover {
+      background-color: #e6f5f3;
+    }
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .galleryHome {
+    & h2 {
+      font-size: 36px;
+      line-height: 36px;
+      margin-bottom: 30px;
+    }
+  }
+}
+@media screen and (max-width: 600px) {
+  .galleryHome {
+    &__box {
+      flex-direction: column;
+      gap: 10px;
+    }
+    &__boxItem {
+      width: 100%;
+    }
+    &__button {
+      margin: 30px auto 0;
+    }
+  }
+}
+
+@media screen and (max-width: 425px) {
+  .galleryHome__button {
+    width: 100%;
+    padding: 16px 40px;
+    margin-top: 20px;
+  }
+}

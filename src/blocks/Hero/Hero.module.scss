@@ -1,0 +1,296 @@
+.hero {
+    padding: 132px 0 70px;
+    &__image {
+        position: absolute;
+        top: -99px;
+        right: -11px;
+    }
+    &__buttonsBox {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 18px;
+    }
+    &__spots {
+        font-weight: 400;
+        font-size: 17px;
+        line-height: 140%;
+        letter-spacing: 0.17px;
+        color: #000000;
+    }
+    &__text {
+        position: relative;
+        font-size: 20px;
+        font-weight: 500;
+        line-height: 28px;
+        text-align: left;
+        padding-left: 20px;
+        margin-left: 35px;
+        margin-bottom: 11px;
+        text-transform: uppercase;
+        &::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 10px;
+            height: 10px;
+            border-radius: 2px;
+            background-color: #B46D61;
+        }
+    }
+    &__title {
+        font-size: 120px;
+        font-weight: 400;
+        line-height: 85%;
+        letter-spacing: -0.02em;
+        text-align: left;
+        margin-left: 33px;
+        margin-bottom: 31px;
+        max-width: 1000px;
+        & b {
+            font-weight: 700;
+        }
+        & span {
+            font-weight: 700;
+            font-size: 26px;
+            line-height: 140%;
+            letter-spacing: 0.17px;
+            margin-top: 30px;
+            display: block;
+            font-family: var(--font-arimo);
+        }
+
+    }
+    &__topBox {
+        position: relative;
+    }
+    &__description {
+        font-size: 17px;
+        font-weight: 400;
+        line-height: 23.8px;
+        letter-spacing: 0.17px;
+        text-align: left;
+        max-width: 564px;
+        margin-bottom: 63px;
+        margin-left: 33px;
+        & b {
+            font-weight: 700;
+        }
+
+    }
+    &__button {
+        margin-left: 33px;
+        &:hover {    
+            & strong {
+                background: #3F9C93;
+            }  
+            & div {
+                background: #3F9C93;
+                color: #FFFFFF;
+            }
+        }
+    }
+    &__downBox {
+        display: flex;
+        align-items: center;
+        margin-top: 136px;
+        &Text {
+            font-size: 46px;
+            font-weight: 400;
+            line-height: 41.4px;
+            letter-spacing: 0.2px;
+            text-align: left;
+            padding: 55px 35px;
+            background: #E1BAAA;
+            border-radius: 50px;
+            font-family: var(--font-playfair-display);
+            & b {
+                font-weight: 700;
+            }
+        }
+        &Wrapper {
+            overflow: hidden;
+            position: relative;
+        }
+        &List {
+            display: flex;
+            background: #FAF2F1;
+            border-radius: 50px;
+            border: 1px solid #F3E2DF;
+            padding: 55px 0;
+            overflow: hidden;
+            gap: 12px;
+            &Wrap {
+                display: flex;
+                gap: 12px;
+                padding-left: 100px;
+            }
+            &Item {
+                flex-shrink: 0;
+                & div {
+                    background: #fff;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    justify-content: center;
+                    min-height: 84px;
+                }
+                  
+                & strong {
+                    background: #fff;
+                }
+                &:hover {
+                    & div {
+                        background: #81CCC5;
+
+                    }
+                    & strong {
+                        background: #81CCC5;
+                    }
+                }
+            }
+        }
+    }
+    &__imageMob {
+        display: none;
+    }
+}
+
+
+@media screen and (max-width: 1350px) {
+    .hero__image {
+        width: 700px;
+        height: auto;
+        top: 0;
+    }
+}
+@media screen and (max-width: 1140px) {
+    .hero__image {
+        top: 100px;
+        width: 600px;
+    }
+}
+@media screen and (max-width: 1060px) {
+    .hero {
+        &__image {
+            top: 100px;
+            width: 600px;
+        }
+        &__title {
+            font-size: 80px;
+            line-height: 78px;
+            margin-left: 0px;
+            margin-bottom: 40px;
+        }
+        &__text {
+            margin-left: 0;
+        }
+        &__description {
+            margin-left: 0;
+        }
+        &__button {
+            margin-left: 0;
+        }
+    }
+
+}
+@media screen and (max-width: 768px) {
+    .hero {
+        padding-bottom: 35px;
+        padding-top: 98px;
+        &__image {
+            display: none;
+        }
+        &__title {
+            font-size: 45px;
+            line-height: 42.75px;
+            text-align: center;
+            margin-bottom: 15px;
+            & span {
+                line-height: 120%;
+                margin-top: 8px;
+            }
+        }
+        &__text {
+            font-weight: 400;
+            font-size: 14px;
+            line-height: 19.6px;
+            text-align: center;
+            width: max-content;
+            margin: 0 auto 15px;
+        }
+        &__description {
+            text-align: center;
+            margin: 0 auto;
+        }
+        &__button {
+            margin-left: 0;
+            
+        }
+        &__imageMob {
+            display: block;
+            width: 100%;
+            height: auto;
+            margin-top: -4px;
+            margin-bottom: 21px;
+        }
+        &__button {
+            margin: 0 auto;
+        }
+        &__downBox {
+            flex-direction: column;
+            margin-top: 60px;
+            &Text {
+                font-size: 30px;
+                line-height: 30px;
+                text-align: left;
+                padding: 25px 35px;
+                border-radius: 16px 16px 0 0;
+                width: 100%;
+                text-align: center;
+            }
+            &List {
+                padding: 18px 0;
+                gap: 11px;
+                width: 100%;
+                border-radius: 0 0 16px 16px;
+                &Item {
+                    & div {
+                        min-height: 71px;
+                        padding: 18px 35px;
+                        font-size: 15px;
+                        line-height: 21px;
+                        & span {
+                            font-size: 12px;
+                            line-height: 17px;
+                        }
+                    }
+                }
+            }
+        }
+        &__buttonsBox {
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+        }
+    }
+
+}
+@media screen and (max-width: 450px) {
+    .hero {
+        &__button {
+            width: 100%;
+            & div {
+                width: calc(100% - 44px);
+            }
+            & strong {
+                width: 59px;
+                height: 59px;
+            }
+        }
+    }
+}
+
+

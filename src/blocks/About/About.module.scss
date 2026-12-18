@@ -1,0 +1,304 @@
+.about {
+  padding: 30px 0 60px;
+  &__button {
+    margin-top: 200px;
+    z-index: 2;
+    position: relative;
+    margin-bottom: 61px;
+    margin-left: 20px;
+    & div {
+      max-width: 221px;
+      text-align: center;
+      font-size: 15px;
+      font-weight: 700;
+      line-height: 18.75px;
+    }
+    &:hover {
+      & strong {
+        background: #3f9c93;
+      }
+      & div {
+        background: #3f9c93;
+        color: #ffffff;
+      }
+    }
+  }
+  &__box {
+    display: flex;
+    gap: 46px;
+    &Left {
+      position: relative;
+      width: calc(50% - 23px);
+      flex-shrink: 0;
+      &Image {
+        position: absolute;
+        width: 100%;
+        height: auto;
+        top: 0;
+        left: 0;
+        z-index: 1;
+      }
+      &Text {
+        position: relative;
+        z-index: 2;
+        font-family: var(--font-playfair-display);
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 23.4px;
+        letter-spacing: 0.2px;
+        text-align: left;
+        margin-top: 81px;
+        margin-left: 33px;
+        max-width: 259px;
+        & b {
+          font-weight: 600;
+        }
+      }
+    }
+    &Right {
+      margin-top: 48px;
+      width: calc(50% - 23px);
+      &Title {
+        font-size: 60px;
+        font-weight: 400;
+        line-height: 60px;
+        text-align: left;
+        margin-bottom: 44px;
+        & b {
+          font-weight: 700;
+          line-height: 57.6px;
+        }
+      }
+      &Subtitle {
+        font-size: 22px;
+        font-weight: 700;
+        line-height: 30.8px;
+        margin-bottom: 16px;
+      }
+      &Subtitle2 {
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 25.2px;
+      }
+      &List {
+        display: flex;
+        gap: 34px;
+        margin-bottom: 44px;
+        &Item {
+          background: #faf2f1;
+          padding: 14px 28px;
+          display: flex;
+          gap: 10px;
+          align-items: center;
+          border-radius: 50px;
+          border: 1px solid #f3e2df;
+          font-size: 15px;
+          font-weight: 400;
+          line-height: 21px;
+          letter-spacing: 0.17px;
+          text-align: left;
+          position: relative;
+          & strong {
+            font-size: 42px;
+            font-weight: 700;
+            line-height: 42px;
+            font-family: var(--font-playfair-display);
+          }
+          &:last-of-type::after {
+            content: url('/icon-list.svg');
+            position: absolute;
+            top: 2px;
+            left: -44px;
+            width: 54px;
+            height: 54px;
+            z-index: 2;
+          }
+          &:first-of-type {
+            z-index: 3;
+            max-width: 300px;
+          }
+          &:last-of-type {
+            z-index: 1;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 1400px) {
+  .about {
+    &__button {
+      margin-top: 173px;
+      margin-left: 6px;
+    }
+    &__boxRightListItem {
+      flex-direction: column;
+      text-align: center;
+      &:last-of-type::after {
+        top: 27px;
+      }
+    }
+  }
+}
+@media screen and (max-width: 1300px) {
+  .about {
+    &__button {
+      margin-top: 20px;
+      margin-left: 6px;
+    }
+    &__boxLeftImage {
+      position: static;
+    }
+  }
+}
+@media screen and (max-width: 1060px) {
+  .about {
+    &__box {
+      gap: 41px;
+      flex-direction: column-reverse;
+      &Right {
+        width: 100%;
+      }
+      &Left {
+        width: 100%;
+      }
+      &LeftImage {
+        position: absolute;
+        top: -80px;
+        width: 100%;
+        display: none;
+      }
+      &LeftText {
+        margin-top: 0px;
+        margin-left: 0px;
+        max-width: 400px;
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .about {
+    padding: 30px 0 35px;
+    &__box {
+      &Right {
+        margin-top: 0;
+      }
+      &RightTitle {
+        font-size: 36px;
+        line-height: 36px;
+        margin-bottom: 30px;
+        & b {
+          line-height: 36px;
+        }
+      }
+      &RightList {
+        margin-bottom: 24px;
+        &Item {
+          padding: 10px 20px;
+        }
+      }
+      &RightSubtitle {
+        font-size: 20px;
+        line-height: 26px;
+        margin-bottom: 12px;
+      }
+      &RightSubtitle2 {
+        font-size: 16px;
+        line-height: 22.4px;
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 530px) {
+  .about {
+    &__boxLeftImage {
+      display: block;
+    }
+    &__box {
+      &LeftImage {
+        position: absolute;
+        top: -40px;
+        width: 100%;
+      }
+      &LeftText {
+        margin-top: 0px;
+        margin-left: 11px;
+        max-width: 200px;
+        font-size: 13px;
+        line-height: 16.9px;
+      }
+    }
+    &__button {
+      margin-top: 136px;
+    }
+  }
+}
+
+@media screen and (max-width: 450px) {
+  .about {
+    &__boxRightList {
+      position: relative;
+      gap: 0;
+      &::after {
+        content: url('/icon-list2.svg');
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 52px;
+        height: 52px;
+        object-fit: contain;
+        z-index: 7;
+      }
+      &Item {
+        padding: 10px 20px;
+        font-size: 13px;
+        line-height: 18.2px;
+        letter-spacing: 0.15px;
+        width: 50%;
+        gap: 4px;
+        & strong {
+          font-size: 33.33px;
+          line-height: 40px;
+        }
+      }
+      &Item:last-of-type::after {
+        display: none;
+      }
+    }
+    &__boxLeftImage {
+      left: 0px;
+      width: calc(100% + 30px);
+    }
+    &__boxLeftText {
+      font-size: 14px;
+      line-height: 16.9px;
+      max-width: 170px;
+    }
+    &__button {
+      margin-top: 170px;
+      margin-bottom: 0;
+      margin-left: 0;
+      max-width: 100%;
+      width: 100%;
+      & div {
+        max-width: calc(100% - 44px);
+        width: calc(100% - 44px);
+      }
+      & strong {
+        width: 59px;
+        height: 59px;
+        min-width: 59px;
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .about__button {
+    margin-top: 124px;
+  }
+}

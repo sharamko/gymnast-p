@@ -1,0 +1,127 @@
+.cta {
+    padding: 60px 0;
+    &__box {
+        background: #81CCC5;
+        border-radius: 24px;
+        position: relative;
+        padding: 103px 95px;
+    } 
+    &__image {
+        position: absolute;
+        bottom: 0;
+        right: -50px;
+    }
+    &__title {
+        font-size: 60px;
+        font-weight: 700;
+        line-height: 66px;
+        max-width: 520px;
+    }
+    &__description {
+        font-size: 17px;
+        font-weight: 400;
+        line-height: 23.8px;
+        max-width: 520px;
+        margin: 30px 0 70px;
+        & b {
+            font-weight: 700;
+        }
+    }
+    &__button {
+        & div {
+            background: #fff;
+        }
+          
+        & strong {
+            background: #fff;
+            & svg {
+                transition: all 0.3s ease-in-out;
+            }
+        }
+        &:hover {
+            & div {
+                background: #0E0E0D;
+                color: #fff;
+            }
+            & strong {
+                background: #0E0E0D;
+                & svg rect {
+                    fill: #fff;
+                }
+                & svg path {
+                    fill: #0E0E0D;
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 1340px) {
+    .cta__image {
+        width: 700px;
+        height: auto;
+    }
+    .cta__box {
+        padding: 60px;
+    }
+}
+@media screen and (max-width: 1140px) {
+    .cta__image {
+        width: 500px;
+        height: auto;
+    }
+}
+@media screen and (max-width: 1000px) {
+    .cta__image {
+        width: 400px;
+        height: auto;
+    }
+    .cta__box {
+        padding-bottom: 160px;
+    }
+}
+@media screen and (max-width: 768px) {
+    .cta {
+        padding: 35px 0;
+        &__box {
+            padding: 60px 12px;
+        }
+        &__image {
+           position: static;
+           max-width: 400px;
+           width: 100%;
+           margin: 0 auto;
+        }
+        &__title {
+            font-size: 36px;
+            line-height: 39.6px;
+            letter-spacing: 0px;
+            text-align: center;
+            margin: 0 auto 30px;
+
+        }
+        &__description {
+            font-size: 17px;
+            line-height: 23.8px;
+            margin: 0 auto;
+            max-width: 500px;
+            text-align: center;
+        }
+        &__button {
+            margin: 0 auto;
+        }
+    }
+}
+
+@media screen and (max-width: 450px) {
+    .cta__button {
+        width: 100%;
+        & div {
+            width: calc(100% - 44px);
+        }
+        & strong {
+            width: 59px;
+            height: 59px;
+        }
+    }
+}

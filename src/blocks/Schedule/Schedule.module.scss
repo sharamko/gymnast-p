@@ -1,0 +1,163 @@
+.schedule {
+  padding: 142px 0 0;
+  margin-bottom: 100px;
+  & h1 {
+    font-weight: 700;
+    font-size: 60px;
+    line-height: 105%;
+    text-align: center;
+    color: #0e0e0d;
+    margin-bottom: 44px;
+  }
+  &__box {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: center;
+    width: 100%;
+    max-width: 882px;
+    margin: 0 auto;
+  }
+  &__item {
+    border: 1px solid #81ccc580;
+    border-radius: 24px;
+    overflow: hidden;
+    &Top {
+      background: #e6f5f3;
+      border-bottom: 1px solid #81ccc580;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 20px 24px;
+    }
+    &Title {
+      font-weight: 700;
+      font-size: 26px;
+      line-height: 125%;
+      font-family: var(--font-arimo);
+    }
+    &Box {
+      padding: 10px;
+      display: flex;
+      border-radius: 10px;
+      gap: 28px;
+      background: #ffffff;
+      &Text {
+        font-weight: 400;
+        font-size: 15px;
+        line-height: 140%;
+        letter-spacing: 0.17px;
+        padding-left: 34px;
+        display: flex;
+        flex-direction: column;
+        color: #0e0e0dcc;
+        position: relative;
+        & span {
+          display: block;
+          font-weight: 700;
+          color: #0e0e0d;
+        }
+        &::before {
+          content: url('/icon-program.svg');
+          position: absolute;
+          left: 0;
+          top: 50%;
+          transform: translateY(-50%);
+          width: 24px;
+          height: 24px;
+        }
+      }
+    }
+    &Down {
+      padding: 20px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      &Card {
+        background: #faf2f1;
+        border-radius: 20px;
+        padding: 20px;
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 20px;
+        &Left {
+          display: flex;
+          flex-direction: column;
+          gap: 6px;
+          & p {
+            font-weight: 700;
+            font-size: 18px;
+            line-height: 140%;
+          }
+        }
+        &Right {
+          max-width: 270px;
+          display: flex;
+          flex-direction: column;
+          gap: 2px;
+          h4 {
+            font-weight: 700;
+            font-size: 18px;
+            line-height: 140%;
+            color: #0e0e0d;
+          }
+          p {
+            font-weight: 400;
+            font-size: 14px;
+            line-height: 140%;
+            color: #0e0e0de5;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .schedule {
+    padding: 98px 0 35px;
+    margin-bottom: 0px;
+    h1 {
+      margin-bottom: 30px;
+      text-align: left;
+      font-size: 36px;
+      line-height: 100%;
+    }
+    &__itemTop {
+      padding: 20px 12px;
+      gap: 10px;
+      flex-direction: column;
+    }
+    &__itemTitle {
+      font-size: 22px;
+    }
+    &__itemBox {
+      gap: 16px;
+    }
+    &__itemBoxText {
+      font-size: 14px;
+    }
+    &__itemDown {
+      padding: 16px 12px;
+      &Card {
+        gap: 8px;
+        flex-direction: column;
+        padding: 16px;
+        &Left p {
+          font-size: 14px;
+        }
+        &Right {
+          max-width: 100%;
+          h4 {
+            font-size: 14px;
+          }
+          p {
+            font-size: 14px;
+          }
+        }
+      }
+    }
+  }
+}

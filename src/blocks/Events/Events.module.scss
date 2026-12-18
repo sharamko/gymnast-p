@@ -1,0 +1,209 @@
+.events {
+  padding: 130px 0 60px;
+  &__title {
+    font-weight: 400;
+    font-size: 60px;
+    line-height: 63px;
+    letter-spacing: 0px;
+    text-align: center;
+    max-width: 684px;
+    margin: 0 auto 24px;
+    & b {
+      font-weight: 700;
+    }
+  }
+  &__description {
+    font-size: 17px;
+    line-height: 23.8px;
+    letter-spacing: 0.17px;
+    text-align: center;
+    max-width: 584px;
+    margin: 0 auto 44px;
+    & b {
+      font-weight: 700;
+    }
+  }
+  &__list {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  &__item {
+    display: flex;
+    flex-direction: column;
+    width: calc(33.33% - 13.33px);
+    border: 1px solid #81ccc580;
+    border-radius: 24px;
+    overflow: hidden;
+    &Disabled {
+      opacity: 0.5;
+    }
+    &Head {
+      background: #e6f5f3;
+      border-radius: 24px 24px 0px 0px;
+      border-bottom: 1px solid #81ccc580;
+      padding: 20px 10px;
+      min-height: 146px;
+      &Title {
+        font-weight: 700;
+        font-size: 22px;
+        line-height: 27.5px;
+        letter-spacing: 0px;
+        text-align: center;
+        max-width: 260px;
+        margin: 0 auto 10px;
+        font-family: var(--font-arimo);
+      }
+      &Date {
+        border-radius: 50px;
+        background: #fff;
+        padding: 8px 16px;
+        display: flex;
+        gap: 8px;
+        align-items: center;
+        color: rgba(14, 14, 13, 0.8);
+        font-size: 14px;
+        font-weight: 700;
+        line-height: 140%;
+        width: max-content;
+        margin: 0 auto;
+      }
+    }
+    &Body {
+      padding: 20px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex-grow: 1;
+      &El {
+        margin-bottom: 20px;
+      }
+      &Info {
+        border-radius: 20px;
+        background: #faf2f1;
+        display: flex;
+        padding: 20px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        margin-bottom: 20px;
+
+        &Files {
+          display: flex;
+          gap: 8px;
+          align-items: flex-start;
+          flex-direction: column;
+          & a {
+            color: #b46d61;
+            font-weight: 700;
+            font-size: 12px;
+            line-height: 16.8px;
+            text-decoration: underline;
+            transition: all 0.3s ease-in-out;
+            &:hover {
+              color: #3f9c93;
+            }
+          }
+        }
+
+        &Link {
+          width: 100%;
+          padding-top: 8px;
+          border-top: 1px solid #81ccc580;
+
+          a {
+            font-size: 14px;
+          }
+        }
+        &Item {
+          display: flex;
+          gap: 8px;
+          align-items: center;
+          justify-content: space-between;
+          width: 100%;
+          & p:first-child {
+            color: rgba(14, 14, 13, 0.9);
+            font-size: 14px;
+            font-weight: 400;
+            line-height: 140%;
+          }
+          & p:last-child {
+            color: rgba(14, 14, 13, 0.8);
+            text-align: right;
+            font-size: 14px;
+            font-style: normal;
+            font-weight: 700;
+            line-height: 140%;
+          }
+        }
+      }
+      &ButtonBox {
+        & P {
+          color: rgba(14, 14, 13, 0.8);
+          font-size: 14px;
+          font-weight: 400;
+          line-height: 140%;
+          text-align: center;
+        }
+      }
+      &Button {
+        width: 100%;
+        margin-bottom: 10px;
+        &:disabled {
+          //  opacity: 0.5;
+          pointer-events: none;
+        }
+        & div {
+          width: calc(100% - 48px);
+        }
+        &:hover {
+          & strong {
+            background: #3f9c93;
+          }
+          & div {
+            background: #3f9c93;
+            color: #ffffff;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 1240px) {
+  .events__item {
+    width: calc(50% - 10px);
+  }
+}
+@media screen and (max-width: 768px) {
+  .events {
+    padding-top: 98px;
+    padding-bottom: 35px;
+    &__list {
+      gap: 10px;
+      flex-direction: column;
+    }
+    &__item {
+      min-height: auto;
+      width: 100%;
+    }
+    &__title {
+      font-size: 36px;
+      line-height: 36px;
+      margin-bottom: 15px;
+    }
+    &__description {
+      font-size: 17px;
+      line-height: 23.8px;
+      margin-bottom: 30px;
+    }
+    &__itemBody {
+      padding: 16px 12px 20px;
+      gap: 30px;
+      height: auto;
+    }
+    &__itemHead {
+      min-height: auto;
+    }
+  }
+}

@@ -1,0 +1,58 @@
+.sponsors {
+  padding: 60px 50px 0;
+
+  &__box {
+    background: #e6f5f3;
+    padding: 40px 0;
+    border-radius: 24px;
+  }
+
+  &__wrap {
+    overflow: hidden;
+    position: relative;
+  }
+
+  &__track {
+    display: flex;
+    gap: 100px;
+    will-change: transform;
+  }
+
+  &__item {
+    width: 155px;
+    height: 85px;
+    flex-shrink: 0;
+    filter: grayscale(100%);
+    transition: filter 0.3s ease;
+    cursor: pointer;
+
+    &:hover {
+      filter: grayscale(0%);
+    }
+
+    img {
+      object-fit: contain;
+      object-position: center;
+      max-width: 100%;
+      max-height: 100%;
+    }
+  }
+
+  @media screen and (max-width: 768px) {
+    padding: 20px 8px 0;
+
+    &__item {
+      width: 100px;
+      height: 55px;
+    }
+
+    &__track {
+      gap: 60px;
+    }
+
+    &__box {
+      padding: 20px 0;
+      border-radius: 16px;
+    }
+  }
+}

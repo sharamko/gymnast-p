@@ -1,0 +1,45 @@
+.transform {
+    padding: 60px 0;
+    &__title {
+        font-size: 60px;
+        font-weight: 400;
+        line-height: 63px;
+        text-align: center;
+
+        margin: 0 auto 44px;
+        & b {
+            font-weight: 700;
+        }
+
+    }
+    &__range {
+        width: 400px;
+        height: 3px;
+        background: #E7E7E7;
+        margin: 30px auto 0;
+        position: relative;
+      }
+      
+    &__progress {
+        height: 100%;
+        background: #81CCC5;
+        transition: width 0.5s ease-in-out;
+    }
+      
+}
+
+@media screen and (max-width: 1080px) {
+    .transform__range {
+        display: none;
+    }
+}
+@media screen and (max-width: 768px) {
+    .transform {
+        padding: 35px 0;
+        &__title {
+            font-size: 36px;
+            line-height: 36px;
+            margin-bottom: 30px;
+        }
+    }
+}
